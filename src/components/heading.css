@@ -1,0 +1,35 @@
+.heading-card{
+    text-align: center;
+    margin: 20px auto;
+    background-color: lightpink;
+    width: 300px;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+.heading-card h1{
+    color:#5e181d;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.heading-card h2{
+    color:#742121;
+    font-size: 20px;
+}
+
+.heading-card button{
+    background : white;
+    color: #764ba2;
+    border-radius: 20px;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.heading-card button:hover{
+    background : #764ba2;
+    color: white;
+    transform: scale(1.1);
+}
+

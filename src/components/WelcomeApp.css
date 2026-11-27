@@ -1,0 +1,19 @@
+.welcome-card{
+    background: #c08e4c;
+    color: #a40584;
+    text-align: center;
+    padding: 40px;
+    margin: 40px auto;
+    width: 50%;
+    border-radius: 20px;
+}
+
+.welcome-card h1{
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.welcome-card h2{
+    font-size: 23px;
+    margin-bottom: 10px;
+}
